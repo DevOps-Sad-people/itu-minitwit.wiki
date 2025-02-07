@@ -22,6 +22,7 @@
   - Great for concurrency
   - Not designed for web applications
     - Reports of longer development time
+  - More low-level features (e.g. pointers)
   - DevOps => popular for microservices
   - Founded by Google (Trustworthy)
 
