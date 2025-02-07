@@ -11,10 +11,10 @@
   - Founded by Microsoft (Trustworthy)
 - **Ruby + Sinatra**
   - No familiarity
-  - Interesting (to learn new technologies)
+  - **Interesting (to learn new technologies)**
   - Lighter than Go
-  - Very readable & learnable
-  - Rapid development
+  - **Very readable & learnable**
+  - **Rapid development**
   - Interpreted => Slower
     - Reports of lower scalability
 - **Go + Gorilla**
@@ -28,8 +28,9 @@
 
 Process of choosing:
 1. List up reason for choosing/not choosing the candidate languages.
-2. Have LLM (DeepSeek) rewrite the application logic into all three languages.
-3. Choose the language
+2. Vote
+
+We chose Ruby + Sinatra
 
 
 ## C# example:
