@@ -32,7 +32,7 @@ Process of choosing:
 
 
 
-`ruby
+```ruby
 require 'sinatra'
 require 'sinatra/reloader' if development? # Optional for development
 
@@ -83,4 +83,5 @@ end
 get '/hello/:name' do |n|
   @name = n.capitalize
   erb :greeting
-end`
+end
+```
