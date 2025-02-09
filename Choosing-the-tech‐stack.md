@@ -1,6 +1,4 @@
 ## Language and Web Framework
-
-### Contenders
 - **C# + Razor-Pages**
   - Familiarity with both the language and framework
   - Big enterprise standard
@@ -26,8 +24,17 @@
   - DevOps => popular for microservices
   - Founded by Google (Trustworthy)
 
-Process of choosing:
-1. List up reason for choosing/not choosing the candidate languages.
-2. Vote
+We chose Ruby + Sinatra.
 
-We chose Ruby + Sinatra
+
+## Testing
+- **Minitest**
+  - Built-in
+  - Often standard in web frameworks
+  - Very light and efficient
+- **RSpec**
+  - Very readable DSL
+  - Very popular alternative to minitest
+  - Large toolkit
+
+We chose RSpec, as we're prioritizing readable and maintainable technologies. It is also a very popular and large toolkit, which is great for testing!
