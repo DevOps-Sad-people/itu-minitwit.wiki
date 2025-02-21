@@ -38,3 +38,27 @@ We chose Ruby + Sinatra.
   - Large toolkit
 
 We chose RSpec, as we're prioritizing readable and maintainable technologies. It is also a very popular and large toolkit, which is great for testing!
+
+
+## Virtualization
+- **Docker**
+- **Vagrant**
+
+
+## Deployment
+- **Digital Ocean**
+  - focuses on simplicity
+  - easy to learn CLI/interface
+  - great tooling
+  - sufficient credits to cover our needs
+- **AWS**/**Microsoft Azure**
+  - industry leading, popular
+  - customizability
+  - steeper learning curve
+  - more enterprise focused
+
+They both offer rental of VMs.
+
+We chose Digital Ocean because of its simplicity and great tooling.
+
+Because of the simplicity we can focus on everything else, rather than learning how a complex tool works.
