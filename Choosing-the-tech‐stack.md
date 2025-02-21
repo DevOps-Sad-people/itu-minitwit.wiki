@@ -66,3 +66,20 @@ They both offer rental of VMs.
 We chose Digital Ocean because of its simplicity and great tooling.
 
 Because of the simplicity we can focus on everything else, rather than learning how a complex tool works.
+
+## Change of database
+- **SQLite**
+  - SQLite locks during writes
+  - Does not scale as well
+  - Great for development
+- **MySQL**
+  - Simpler feature set
+  - Industry standard
+  - Great for large amount of reads
+  - Oracle owned
+- **PostgresQL**
+  - Advanced query features
+  - Industry standard
+  - Open-source
+
+We went with postgres. Both MySQL and postgres are great options for our purpose - familiarity with postgres and open-sourced tech ruled the choice.
