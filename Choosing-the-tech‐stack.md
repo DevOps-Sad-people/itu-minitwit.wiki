@@ -24,7 +24,11 @@
   - DevOps => popular for microservices
   - Founded by Google (Trustworthy)
 
-We chose Ruby + Sinatra.
+We chose Ruby + Sinatra because of the readibility and learnability.
+
+It allows us to do rapid development.
+
+We also find it interesting to learn new technologies.
 
 
 ## Testing
@@ -47,9 +51,9 @@ We chose RSpec, as we're prioritizing readable and maintainable technologies. It
 
 ## Deployment
 - **Digital Ocean**
-  - focuses on simplicity
-  - easy to learn CLI/interface
-  - great tooling
+  - **focuses on simplicity**
+  - **easy to learn CLI/interface**
+  - **great tooling**
   - sufficient credits to cover our needs
 - **AWS**/**Microsoft Azure**
   - industry leading, popular
