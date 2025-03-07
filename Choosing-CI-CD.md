@@ -13,7 +13,7 @@ We have chosen Github actions
   - Supports Multiple Runners: Linux, macOS, and Windows
   - Highly Customizable Workflows: You can define the workflows in YAML files
 - Built-in Security Features
-- GitHub Actions provides secrets management, role-based access control
+  - GitHub Actions provides secrets management, role-based access control
 - Parallel Execution: Supports matrix builds and parallel jobs, reducing build and deployment time
 - Tight GitHub Integration: Workflows can trigger on pull requests, pushes, issue comments, and other GitHub events, enabling efficient automation.
 
