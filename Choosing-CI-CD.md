@@ -5,7 +5,7 @@ We are choosing to run our CI and CD with Github actions, this is the easiest wa
 
 We have chosen Github actions 
 - Seamless integration into github
-- Cost-Effective: It is free for open source project (2000 min pr month)
+- Cost-Effective: It is free for open source project (3000 min pr month)
 - Extensive Marketplace and Reusable Workflows
    - Pre-Built Actions
    - Reusable Workflows
