@@ -85,15 +85,27 @@ Because of the simplicity we can focus on everything else, rather than learning 
 We went with postgres. Both MySQL and postgres are great options for our purpose - familiarity with postgres and open-sourced tech ruled the choice.
 
 ## Monitoring
-We chose Prometheus + Grafana for our monitoring stack.
+We chose **Prometheus** + **Grafana** for our monitoring stack.
 
-Prometheus provides several features which are useful for us:
+**Prometheus** provides several features which are useful for us:
 - centralized, pull-based metric collection
 - metrics are time-series based -> can show changes over time
 - had ane existing Ruby client library -> easy setup & integration with our system
 
-Grafana:
-- metric visualization tool, integrates well with Prometheus
-- supports a wide of metric types
+**Grafana:**
+- integrates well with Prometheus
+- supports a wide range of metric types
 - (relatively) easy to use by writing PromQL queries
 - supports alerts (e.g. email)
+
+## Logging
+- **ELFK stack - Filebeat + Logstash + Elasticsearch + Kibana**
+  - very popular, pretty much industry standard
+  - nice interoperability (Kibana is tailored for Elasticsearch)
+  - Logstash + Elasticsearch can be very resource-heavy -> Filebeat addresses this with lightweight log collection
+- **Grafana + Loki**
+  - less resource-heavy
+  - could integrate well into our existing Grafana service
+  - less popular choice
+
+We chose the ELFK stack mainly because it's the most popular choice, and we wanted to get familiar with it.
