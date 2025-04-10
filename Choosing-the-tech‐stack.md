@@ -83,3 +83,17 @@ Because of the simplicity we can focus on everything else, rather than learning 
   - Open-source
 
 We went with postgres. Both MySQL and postgres are great options for our purpose - familiarity with postgres and open-sourced tech ruled the choice.
+
+## Monitoring
+We chose Prometheus + Grafana for our monitoring stack.
+
+Prometheus provides several features which are useful for us:
+- centralized, pull-based metric collection
+- metrics are time-series based -> can show changes over time
+- had ane existing Ruby client library -> easy setup & integration with our system
+
+Grafana:
+- metric visualization tool, integrates well with Prometheus
+- supports a wide of metric types
+- (relatively) easy to use by writing PromQL queries
+- supports alerts (e.g. email)
