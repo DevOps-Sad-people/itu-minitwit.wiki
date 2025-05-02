@@ -22,5 +22,6 @@
 - Development environemnt: local => branch => staging => production
 - Backup strategy (cron job every three hours)
 - Terraform???
+- Optimal architecture vs. current architecture. (A lot of pressure on manager)
 
 other then that we did great
