@@ -23,5 +23,6 @@
 - Backup strategy (cron job every three hours)
 - Terraform???
 - Optimal architecture vs. current architecture. (A lot of pressure on manager)
+- Thoughts on using Ruby+Sinatra
 
-other then that we did great
+other then that we did great :)
