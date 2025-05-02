@@ -4,7 +4,7 @@
 - Stale ReadMe.md throughout project
 - Docker Swarm networking problem.
 - Docker compose versioning problem (moving to stack)
-- Log-overflow problem. Inaccess to 
+- Log-overflow problem. Access denied to machine. Massive clutch
 - Database logical replication resulting in db crash
 - Database hack (in the beginning)
 - Returning wrong statuscode (Misalignment with simulation)
@@ -24,5 +24,6 @@
 - Terraform???
 - Optimal architecture vs. current architecture. (A lot of pressure on manager)
 - Thoughts on using Ruby+Sinatra
+- Thoughts on using AI (Maybe some thoughts on which chatbot proved the most effective). What workflows did we use. Understanding configuration files using AI.
 
 other then that we did great :)
