@@ -10,7 +10,7 @@
 - Returning wrong statuscode (Misalignment with simulation)
 - Problem with E2E testing. Selenium caused problems, clutch playwright
 - ELK logging resource heavy + too many fields + all fields were indexed
-- Filebeat on all warm nodes
+- Filebeat on all swarm nodes
 - Logging deployment: put config images in
 - scp files onto server and then deployment (Discuss ups/downs)
 - Upgrading to NGINX, setting up ufw, moving to domain
