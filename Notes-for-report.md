@@ -1,35 +1,40 @@
 # Evolution and refactoring
 Finishing a sprint and adding a new feature 
-- [ ] ELK logging resource heavy + too many fields + all fields were indexed
-- [ ] Filebeat on all swarm nodes
-- [ ] Logging deployment: put config images in
-- [ ] scp files onto server and then deployment (Discuss ups/downs)
-- [ ] Migrating from SQLite to PostgreSQL
-- [ ] Docker Swarm networking problem.
-- [ ] Docker compose versioning problem (moving to stack)
+- [ ] [G/Z] ELK logging resource heavy + too many fields + all fields were indexed
+- [ ] [G/Z] Filebeat on all swarm nodes
+- [ ] [G/Z] Logging deployment: put config images in
+- [ ] [G/Z] scp files onto server and then deployment (Discuss ups/downs)
+    - You can destroy the prod environment with wrong files/wrong docker compose
+- [ ] [Nic] Migrating from SQLite to PostgreSQL
+
 
 # Operation
 Keep the system running
-- [ ] Large amount of features cloging up in staging (Impossible to migrate to production)
-- [ ] Database logical replication resulting in db crash
-- [ ] Log overflow problem. Access denied to machine. Massive clutch
-- [ ] Backup strategy (cron job every three hours)
+
+- [ ] [Nic] Database logical replication resulting in db crash
+- [ ] [G/Z]Log overflow problem. Access denied to machine. Massive clutch
+- [ ] [Nic] Backup strategy (cron job every three hours)
 
 # Maintenance
 Keep system up to date and fix bugs 
-- [ ] Stale ReadMe.md throughout project
-- [ ] Returning wrong statuscode (Misalignment with simulation)
-- [ ] Upgrading to NGINX, setting up ufw, moving to domain
-- [ ] Simulator IP protection stopped sim access (causing errors)
+- [ ] [Seb/Nick] Stale ReadMe.md throughout project
+- [ ] [Seb/Nick]Returning wrong statuscode (Misalignment with simulation) 
+   - Thanks to running similator in the CI/CD pipeline we found this
+- [ ] [Nic] Upgrading to NGINX, setting up ufw, moving to domain
+- [ ] [Nic] Simulator IP protection stopped sim access (causing errors)
+- [ ] [Nic] Docker Swarm networking problem.
+- [ ] [Seb/Nick] Docker compose versioning problem (moving to stack)
+- [ ] [G/Z] Tagging docker containers 
+- [ ] [Seb/Nick] Large amount of features cloging up in staging (Impossible to migrate to production)
 
 
 # Reflect and describe what was the "DevOps" style of your work.
-- [ ] Reflect on the workflow. Extensive Friday meeting. Split work into three groups
-- [ ] Development environemnt: local => branch => staging => production
-- [ ] Repo settings. Workflows on merge. Require 1 team member on pull requests.
-- [ ] Running simulator in workflows
+- [ ] [Seb/Nick] Reflect on the workflow. Extensive Friday meeting. Split work into three groups
+- [ ] [Seb/Nick] Development environemnt: local => branch => staging => production
+- [ ] [Seb/Nick] Repo settings. Workflows on merge. Require 1 team member on pull requests.
+- [ ] [Seb/Nick] Running simulator in workflows
 
-# Discuss in report
+# Discuss in report [ALL]
 - [ ] Terraform
 - [ ] Problem with E2E testing. Selenium caused problems, clutch playwright
 - [ ] Database hack (in the beginning)
