@@ -6,30 +6,29 @@ Finishing a sprint and adding a new feature
 - Logging deployment: put config images in
 - scp files onto server and then deployment (Discuss ups/downs)
 - Migrating from SQLite to PostgreSQL
-
+- Docker Swarm networking problem.
+- Docker compose versioning problem (moving to stack)
 
 # Operation
 Keep the system running
 - Large amount of features cloging up in staging (Impossible to migrate to production)
-- Stale ReadMe.md throughout project
-- Docker Swarm networking problem.
-- Docker compose versioning problem (moving to stack)
-- Repo settings. Workflows on merge. Require 1 team member on pull-requests.
-- Running simulator in workflows
+- Database logical replication resulting in db crash
+- Log-overflow problem. Access denied to machine. Massive clutch
+- Backup strategy (cron job every three hours)
 
 # Maintenance
 Keep system up to date and fix bugs 
-- Database logical replication resulting in db crash
-- Log-overflow problem. Access denied to machine. Massive clutch
+- Stale ReadMe.md throughout project
 - Returning wrong statuscode (Misalignment with simulation)
 - Upgrading to NGINX, setting up ufw, moving to domain
-- Backup strategy (cron job every three hours)
 - Simulator IP protection stopped sim access (causing errors)
 
 
 # Reflect and describe what was the "DevOps" style of your work.
 - Reflect on the workflow. Extensive Friday meeting. Split work into three groups
 - Development environemnt: local => branch => staging => production
+- Repo settings. Workflows on merge. Require 1 team member on pull-requests.
+- Running simulator in workflows
 
 # Discuss in report
 - Terraform
