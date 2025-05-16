@@ -3,9 +3,13 @@ Finishing a sprint and adding a new feature
 - [ ] [G/Z] ELK logging resource heavy + too many fields + all fields were indexed
 - [ ] [G/Z] Filebeat on all swarm nodes
 - [ ] [G/Z] Logging deployment: put config images in
+- [ ] [Nic] Migrating from SQLite to PostgreSQL
+- [ ] [Nic] Transition from docker compose to docker swarm (networking problems).
+- [ ] [Seb/Nick] Docker compose versioning problem (moving to stack)
 - [ ] [G/Z] scp files onto server and then deployment (Discuss ups/downs)
     - You can destroy the prod environment with wrong files/wrong docker compose
-- [ ] [Nic] Migrating from SQLite to PostgreSQL
+- [ ] [G/Z] Transition from config files to docker images (Tagging docker containers) 
+- [ ] [Seb/Nick] Large amount of features cloging up in staging (Impossible to migrate to production)
 
 
 # Operation
@@ -22,10 +26,6 @@ Keep system up to date and fix bugs
    - Thanks to running similator in the CI/CD pipeline we found this
 - [ ] [Nic] Upgrading to NGINX, setting up ufw, moving to domain
 - [ ] [Nic] Simulator IP protection stopped sim access (causing errors)
-- [ ] [Nic] Docker Swarm networking problem.
-- [ ] [Seb/Nick] Docker compose versioning problem (moving to stack)
-- [ ] [G/Z] Tagging docker containers 
-- [ ] [Seb/Nick] Large amount of features cloging up in staging (Impossible to migrate to production)
 
 
 # Reflect and describe what was the "DevOps" style of your work.
